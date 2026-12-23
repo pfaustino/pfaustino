@@ -2,12 +2,13 @@
 
 **AI researcher** and **browser game developer** (California). I build horde roguelikes, space sims, and tools with **Vite**, **Three.js**, and **Python**.
 
-[Play GigaZonk](https://pfaustino.github.io/gigazonk/) · [GitHub](https://github.com/pfaustino)
+[Play Trix Slots 2](https://pfaustino.github.io/trixslots2/) · [Play GigaZonk](https://pfaustino.github.io/gigazonk/) · [GitHub](https://github.com/pfaustino)
 
 ## Flagship projects
 
 | Project | Stack | Live |
 |---------|-------|------|
+| [Trix Slots 2](https://github.com/pfaustino/trixslots2) | Vite, Three.js, casino slots | [Play](https://pfaustino.github.io/trixslots2/) |
 | [GigaZonk](https://github.com/pfaustino/gigazonk) | Vite, Three.js, horde roguelike | [Play](https://pfaustino.github.io/gigazonk/) |
 | [boycott-evil](https://github.com/pfaustino/boycott-evil) | TypeScript, Vite | — |
 | [solar-system-trader](https://github.com/pfaustino/solar-system-trader) | JavaScript, space trading | — |
